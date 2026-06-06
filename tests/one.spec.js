@@ -11,4 +11,5 @@ test('second test for browser launch',async ({browser})=>{
 const context=await browser.newContext();
 const page=await context.newPage();
 await page.goto("http://www.facebook.com");
+page.close()
 });
